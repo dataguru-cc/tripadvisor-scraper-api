@@ -69,97 +69,211 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "location_id": "1234567890",
-  "geo_id": "1234567890",
-  "name": "string",
-  "url": "https://example.com/...",
-  "rating": 0.0,
-  "review_count": 0,
-  "ranking": "string",
-  "ranking_position": 0,
-  "award": "string",
-  "description": "string",
+  "location_id": "2149128",
+  "geo_id": "294265",
+  "name": "Gardens by the Bay",
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294265-d2149128-Reviews-Gardens_by_the_Bay-Singapore.html",
+  "rating": 4.7,
+  "review_count": 62650,
+  "ranking": "#2 of 1,340 things to do in Singapore",
+  "ranking_position": 2,
+  "award": "Travelers’ Choice Best of the Best 2026",
+  "description": "An integral part of Singapore's \"City in a Garden\" vision, Gardens by the Bay spans a total of 101 hectares of prime land at the heart of Singapore's new downtown - Marina Bay. Comprising three waterfront gardens - Bay South, Bay East and Bay Central - Gardens by the Bay will be a showcase of horticulture and garden artistry that will bring the world of plants to Singapore and present Singapore…",
   "address": {
-    "full": "string",
-    "street": "string",
-    "postal_code": "string",
-    "country": "string"
+    "full": "18 Marina Gardens Drive Supertree Grove, Singapore 018953 Singapore",
+    "street": "18 Marina Gardens Drive Supertree Grove",
+    "postal_code": "018953",
+    "country": "SG"
   },
-  "neighborhood": "string",
-  "neighborhood_description": "string",
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "phone": "string",
-  "website": "string",
+  "neighborhood": "Central Area/City Area",
+  "neighborhood_description": "Singapore's Central Area, also known as the City Area, is a treasure trove of cultural, historical, and modern attractions. Uncover the rich history of this neighborhood at the National Museum of Singapore or the Asian Civilisations Museum. Marvel at iconic landmarks such as the Marina Bay Sands and the towering skyscrapers that punctuate the skyline. The Central Area is a food lover's paradise…",
+  "latitude": 1.281566,
+  "longitude": 103.86361,
+  "phone": "+1 555-0100",
+  "website": "http://www.gardensbythebay.com.sg",
   "opening_hours": [
     {
-      "day": "string",
+      "day": "Monday",
       "hours": [
-        "string"
+        "5:00 AM - 2:00 AM"
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "hours": [
+        "5:00 AM - 2:00 AM"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "hours": [
+        "5:00 AM - 2:00 AM"
       ]
     }
   ],
-  "opening_hours_summary": "string",
-  "open_now": false,
-  "duration": "string",
+  "opening_hours_summary": "Mo-Su 05:00-02:00",
+  "open_now": null,
+  "duration": "More than 3 hours",
   "breadcrumbs": [
     {
-      "name": "string",
-      "url": "https://example.com/..."
+      "name": "Asia",
+      "url": "https://www.tripadvisor.com/Tourism-g2-Asia-Vacations.html"
+    },
+    {
+      "name": "Singapore",
+      "url": "https://www.tripadvisor.com/Tourism-g294262-Singapore-Vacations.html"
+    },
+    {
+      "name": "Singapore",
+      "url": "https://www.tripadvisor.com/Tourism-g294265-Singapore-Vacations.html"
     }
   ],
   "images": [
-    "string"
+    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/d9/0e/f0/gardens-by-the-bay.jpg?w=1200&h=-1&s=1"
   ],
-  "photo_count": 0,
+  "photo_count": 67286,
   "reviews": [
     {
-      "review_id": "1234567890",
-      "title": "string",
-      "text": "string",
-      "rating": 0.0,
-      "author": "string",
-      "author_location": "string",
-      "author_contributions": 0,
-      "visit_date": "2026-01-01T12:00:00Z",
-      "trip_type": "string",
-      "written_date": "2026-01-01T12:00:00Z",
+      "review_id": "1088840467",
+      "title": "What a beautiful place",
+      "text": "This is one of the most remarkable places I have been to in years. Take a tour around the cloud forest and experience dinosaurs from the Lost World… breathtaking.\nThen go around the flower garden with Disney displays.\nThe sky walk is sensational, although a little scary for anyone not too good with heights.\nFinally go around the flower dome, currently with lots of Christmas bits in and around the…",
+      "rating": 5.0,
+      "author": "CoolDad66",
+      "author_location": "Bury St. Edmunds, United Kingdom",
+      "author_contributions": 81,
+      "visit_date": "Dec 2026",
+      "trip_type": "Couples",
+      "written_date": "December 14, 2026",
       "helpful_votes": 0,
-      "url": "https://example.com/..."
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g294265-d2149128-r1088840467-Gardens_by_the_Bay-Singapore.html"
+    },
+    {
+      "review_id": "1088787999",
+      "title": "Enthralling domes and peaceful gardens.",
+      "text": "We’ve been here twice before and it never ceases to amaze. The closer you look the more you discover. There is a huge range of plants in the 2 domes and the remarkable thing is that they all seem to be in immaculate condition. Not a weed in sight either! The various sculptures and themed additions are brilliantly done and seem to blend into the plants so seamlessly. The outside gardens are also a…",
+      "rating": 5.0,
+      "author": "RoverP",
+      "author_location": "Inverness, United Kingdom",
+      "author_contributions": 891,
+      "visit_date": "Dec 2026",
+      "trip_type": "Couples",
+      "written_date": "December 14, 2026",
+      "helpful_votes": 0,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g294265-d2149128-r1088787999-Gardens_by_the_Bay-Singapore.html"
+    },
+    {
+      "review_id": "1088761743",
+      "title": "It's ok",
+      "text": "It was an experience bellow the expectations. To crowded. The domes are super expensive and not that inetesting.",
+      "rating": 3.0,
+      "author": "ppa10",
+      "author_location": "Lisbon, Portugal",
+      "author_contributions": 3532,
+      "visit_date": "Dec 2026",
+      "trip_type": "Solo",
+      "written_date": "December 14, 2026",
+      "helpful_votes": 0,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g294265-d2149128-r1088761743-Gardens_by_the_Bay-Singapore.html"
     }
   ],
   "tickets_and_tours": [
     {
-      "title": "string",
-      "url": "https://example.com/...",
-      "price_from": 0.0,
-      "original_price": 0.0,
+      "title": "Singapore Guided Tour with 2 Light Shows & 40 minute River Cruise",
+      "url": "https://www.tripadvisor.com/AttractionProductReview-g294265-d33010182-Singapore_Guided_Tour_with_2_Light_Shows_40_minute_River_Cruise-Singapore.html",
+      "price_from": 34.0,
+      "original_price": 36.0,
       "currency": "USD",
-      "duration": "string",
-      "info": "string",
-      "review_count": 0,
-      "free_cancellation": false,
+      "duration": "4h",
+      "info": "Private and Luxury",
+      "review_count": 19,
+      "free_cancellation": true,
       "labels": [
-        "string"
+        "5",
+        "% off"
       ],
-      "image": "string"
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/2f/af/73/caption.jpg?w=800&h=800&s=1"
+    },
+    {
+      "title": "Private Tour Singapore Nighttime sightseeing + River Cruise",
+      "url": "https://www.tripadvisor.com/AttractionProductReview-g294265-d27785364-Private_Tour_Singapore_Nighttime_sightseeing_River_Cruise-Singapore.html",
+      "price_from": 163.0,
+      "original_price": 181.0,
+      "currency": "USD",
+      "duration": "3h 30m",
+      "info": "Private and Luxury",
+      "review_count": 56,
+      "free_cancellation": true,
+      "labels": [
+        "10",
+        "% off"
+      ],
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/fe/b4/23/caption.jpg?w=800&h=800&s=1"
+    },
+    {
+      "title": "Light to night guided tour: Water B River Cruise & 02 Light Shows",
+      "url": "https://www.tripadvisor.com/AttractionProductReview-g294265-d32999558-Light_to_night_guided_tour_Water_B_River_Cruise_02_Light_Shows-Singapore.html",
+      "price_from": 32.0,
+      "original_price": 36.0,
+      "currency": "USD",
+      "duration": "4h",
+      "info": "Private and Luxury",
+      "review_count": 27,
+      "free_cancellation": true,
+      "labels": [
+        "10",
+        "% off"
+      ],
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/2f/4e/2c/caption.jpg?w=800&h=800&s=1"
     }
   ],
   "nearby": [
     {
       "type": "restaurant",
-      "name": "string",
-      "url": "https://example.com/...",
-      "rating": 0.0,
-      "review_count": 0,
-      "distance": "string",
+      "name": "Hopscotch (gardens By The Bay)",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g294265-d25152754-Reviews-Hopscotch_gardens_By_The_Bay-Singapore.html",
+      "rating": 4.7,
+      "review_count": 184,
+      "distance": "322 ft",
       "categories": [
-        "string"
+        "$$ - $$$",
+        "Bar",
+        "Fusion",
+        "Vegan options"
       ],
-      "image": "string"
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/45/8b/98/hopscotch-gardens-by.jpg?w=200&h=-1&s=1"
+    },
+    {
+      "type": "restaurant",
+      "name": "Spago Dining Room by Wolfgang Puck",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g294265-d8683187-Reviews-Spago_Dining_Room_by_Wolfgang_Puck-Singapore.html",
+      "rating": 4.7,
+      "review_count": 2625,
+      "distance": "0.2 mi",
+      "categories": [
+        "$$$$",
+        "American",
+        "Bar",
+        "Vegetarian friendly"
+      ],
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/07/7e/29/big-eye-tuna-tartare.jpg?w=100&h=-1&s=1"
+    },
+    {
+      "type": "restaurant",
+      "name": "Spago Bar & Lounge",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g294265-d13110781-Reviews-Spago_Bar_Lounge-Singapore.html",
+      "rating": 4.8,
+      "review_count": 2962,
+      "distance": "0.2 mi",
+      "categories": [
+        "$$ - $$$",
+        "Bar",
+        "International",
+        "Vegetarian friendly"
+      ],
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/e2/f2/da/every-hour-is-social.jpg?w=200&h=-1&s=1"
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 2.73,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -204,43 +318,92 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
+  "query": "Singapore",
   "destination": {
-    "geo_id": "1234567890",
-    "name": "string",
-    "title": "string",
-    "latitude": 0.0,
-    "longitude": 0.0,
-    "url": "https://example.com/..."
+    "geo_id": "294265",
+    "name": "Singapore Singapore, Asia",
+    "title": "Top 15 Things to Do in Singapore, Singapore - Singapore Attractions",
+    "latitude": null,
+    "longitude": null,
+    "url": "https://www.tripadvisor.com/Attractions-g294265-Activities-Singapore.html"
   },
-  "total_results": 0,
-  "count": 0,
+  "total_results": 4369,
+  "count": 30,
   "results": [
     {
-      "rank": 0,
-      "location_id": "1234567890",
-      "geo_id": "1234567890",
-      "name": "string",
-      "url": "https://example.com/...",
-      "rating": 0.0,
-      "review_count": 0,
+      "rank": 1,
+      "location_id": "2149128",
+      "geo_id": "294265",
+      "name": "Gardens by the Bay",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g294265-d2149128-Reviews-Gardens_by_the_Bay-Singapore.html",
+      "rating": 4.7,
+      "review_count": 62650,
       "categories": [
-        "string"
+        "Points of Interest & Landmarks",
+        "Gardens"
       ],
-      "neighborhood": "string",
-      "open_status": "string",
-      "price_from": 0.0,
-      "price_currency": "string",
-      "price_text": "string",
-      "description": "string",
-      "review_snippet": "string",
-      "image": "string",
-      "award": "string",
-      "latitude": 0.0,
-      "longitude": 0.0
+      "neighborhood": "Marina Bay",
+      "open_status": "Open now",
+      "price_from": 10.0,
+      "price_currency": "USD",
+      "price_text": "Admission tickets from $10",
+      "description": "An integral part of Singapore's \"City in a Garden\" vision, Gardens by the Bay spans a total of 101 hectares of prime land at the heart of Singapore's new downtown - Marina Bay. Comprising three waterfront",
+      "review_snippet": "",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/d9/0e/f0/gardens-by-the-bay.jpg?w=500&h=-1&s=1",
+      "award": "Travelers' Choice 2026 Winner",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "rank": 2,
+      "location_id": "310900",
+      "geo_id": "294265",
+      "name": "Singapore Botanic Gardens",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g294265-d310900-Reviews-Singapore_Botanic_Gardens-Singapore.html",
+      "rating": 4.7,
+      "review_count": 20268,
+      "categories": [
+        "Parks",
+        "Gardens"
+      ],
+      "neighborhood": "Tanglin",
+      "open_status": "Open now",
+      "price_from": 12.0,
+      "price_currency": "USD",
+      "price_text": "Admission tickets from $12",
+      "description": "",
+      "review_snippet": "IMO, the fantastic National Orchid Garden inside the larger Botanic Gardens is well-worth the admission fee.",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/7f/e5/ce/beautiful-botanic-gardens.jpg?w=500&h=400&s=1",
+      "award": "Travelers' Choice 2026 Winner",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "rank": 9,
+      "location_id": "678639",
+      "geo_id": "294265",
+      "name": "Singapore Flyer",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g294265-d678639-Reviews-Singapore_Flyer-Singapore.html",
+      "rating": 4.4,
+      "review_count": 17540,
+      "categories": [
+        "Points of Interest & Landmarks",
+        "Observation Decks & Towers"
+      ],
+      "neighborhood": "Marina Bay",
+      "open_status": "Open now",
+      "price_from": 36.0,
+      "price_currency": "USD",
+      "price_text": "Admission tickets from $36",
+      "description": "At 165 metres tall, Singapore Flyer is a masterpiece of urban architecture and engineering that showcases not only the mesmerizing cosmopolitan cityscape of the tropical Lion City, but even the surrounding",
+      "review_snippet": "",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/ad/1f/18/singapore-flyer.jpg?w=500&h=400&s=1",
+      "award": "Travelers' Choice 2026 Winner",
+      "latitude": null,
+      "longitude": null
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 67.49,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
