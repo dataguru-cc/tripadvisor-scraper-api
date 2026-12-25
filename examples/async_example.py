@@ -1,8 +1,8 @@
 """TripAdvisor scraper API: asyncio + httpx example.
 
 Runs DataGuru's TripAdvisor APIs and prints the JSON they return:
-  - TripAdvisor Attraction Details: $0.0022 per successful request ($2.20 per 1,000)
-  - TripAdvisor Attraction Search: $0.02 per successful request ($20.00 per 1,000)
+  - TripAdvisor Attraction Details: $0.0012 per successful request ($1.20 per 1,000)
+  - TripAdvisor Attraction Search: $0.0076 per successful request ($7.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt
