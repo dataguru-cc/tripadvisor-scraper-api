@@ -45,7 +45,7 @@ Get a TripAdvisor attraction from its URL, including rating, review count, ranki
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tripadvisor/attractions/details`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tripadvisor-attraction-details/
 - Documentation: https://dataguru.cc/documentation/tripadvisor-attraction-details/
 
@@ -293,7 +293,7 @@ Search TripAdvisor for a destination and get its ranked things to do with travel
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tripadvisor/attractions/search`
 - Price: $0.0076 per successful request ($7.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tripadvisor-attraction-search/
 - Documentation: https://dataguru.cc/documentation/tripadvisor-attraction-search/
 
